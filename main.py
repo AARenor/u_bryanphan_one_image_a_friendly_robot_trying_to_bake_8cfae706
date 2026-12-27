@@ -1,4 +1,4 @@
-"""Publish the original illustration for the make.fun image harness."""
+"""Publish the original 1024x1024 illustration for the make.fun harness."""
 
 from pathlib import Path
 import os
